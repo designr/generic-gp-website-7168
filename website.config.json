@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "Gram Panchayat Portal",
+    "tagline": "Empowering Rural Governance",
+    "description": "Official website of the Gram Panchayat - providing information on services, schemes, projects, and community development initiatives.",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "grampanchayat@example.gov.in",
+      "company": "Gram Panchayat Office",
+      "address": "Village Office, District"
     },
     "legal": {
       "privacyPolicy": "/privacy",
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
